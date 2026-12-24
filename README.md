@@ -6,7 +6,7 @@
 
 ## Скачать
 
-**[⬇ Скачать последнюю версию](https://github.com/saburich/NGG-Network/releases/latest)** — сейчас это **0.3.3**. Все версии и контрольные суммы — в разделе [Releases](https://github.com/saburich/NGG-Network/releases).
+**[⬇ Скачать последнюю версию](https://github.com/saburich/NGG-Network/releases/latest)** — сейчас это **0.3.4**. Все версии и контрольные суммы — в разделе [Releases](https://github.com/saburich/NGG-Network/releases).
 
 Установка не требует прав администратора, Node.js, Rust или Java. При необходимости установщик сам загрузит WebView2 от Microsoft. Лаунчер сам скачивает подходящую Java и файлы выбранной версии Minecraft из официального каталога Mojang.
 
